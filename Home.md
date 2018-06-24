@@ -1,1 +1,1 @@
-Welcome to the multi-speaker-tacotron-tensorflow wiki!
+[에러 대처법](https://github.com/carpedm20/multi-speaker-tacotron-tensorflow/wiki/%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%AC%EC%9D%84%EB%95%8C%EB%8A%94-%EC%9D%B4%EB%A0%87%EA%B2%8C)
